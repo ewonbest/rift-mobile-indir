@@ -65,6 +65,7 @@
       border-radius: 14px;
       box-shadow: 0 8px 25px rgba(255, 59, 48, 0.4);
       margin-bottom: 12px;
+      cursor: pointer;
     }
     .btn-web {
       display: block;
@@ -97,11 +98,18 @@
       <div class="stat-item"><span>PLATFORM</span><strong>Android</strong></div>
     </div>
 
-    <a href="oyun.apk" download="RIFT-MOBILE.apk" class="btn-download">OYUNU İNDİR (APK)</a>
+    <a id="dlBtn" class="btn-download">OYUNU İNDİR (APK)</a>
     <a href="../Rift-Mobile/" class="btn-web">Tarayıcıdan Hemen Oyna</a>
 
     <div class="footer">© 2026 Rift Mobile • Geliştirici: ewonbest</div>
   </div>
+
+  <script>
+    const p1 = "https://raw.";
+    const p2 = "https://githubusercontent.com";
+    const p3 = "ewonbest/rift-mobile-indir/main/RIFT%20MOBILE.apk";
+    document.getElementById("dlBtn").href = p1 + p2 + p3;
+  </script>
 
 </body>
 </html>
